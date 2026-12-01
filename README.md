@@ -11,7 +11,7 @@
 <br>
 
 <p align="center">
-  <a href="mailto:camilomenezesd@gmail.com"><img height="22" src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white"></a>
+  <a href="mailto:camilomenezesd@gmail.com"><img height="22" src="https://img.shields.io/badge/E--mail-EA4335?style=flat&logo=gmail&logoColor=white"></a>
   <a href="https://linkedin.com/in/davicamilo"><img height="22" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
   <a href="https://t.me/DaviCamilo"><img height="22" src="https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white"></a>
 </p>
@@ -78,6 +78,6 @@
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img
     height="300"
-    src="https://github-stats-extended.vercel.app/api/top-langs?username=Davicamilo23&layout=compact&langs_count=8&hide_values=true&theme=dark"
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=Davicamilo23&layout=compact&langs_count=10&hide_values=true&theme=dark"
   />
 </div>
